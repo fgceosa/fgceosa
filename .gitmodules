@@ -1,0 +1,6 @@
+[submodule "qorebit-frontend"]
+	path = qorebit-frontend
+	url = git@github.com:rockscaleai/qorebit-frontend.git
+[submodule "qorebit-backend"]
+	path = qorebit-backend
+	url = git@github.com:rockscaleai/qorebit-backend.git
